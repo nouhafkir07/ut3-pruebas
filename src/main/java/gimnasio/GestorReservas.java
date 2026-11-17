@@ -4,10 +4,11 @@ package gimnasio;
  * Gestiona las reservas de una clase dirigida y avisa al socio del resultado.
  */
 public class GestorReservas {
-
+    //Atributos de la clase
     private final ClaseDirigida clase;
     private final Notificador notificador;
 
+    //Constructor de la clase
     public GestorReservas(ClaseDirigida clase, Notificador notificador) {
         this.clase = clase;
         this.notificador = notificador;
