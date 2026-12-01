@@ -18,4 +18,5 @@ class SocioTest {
 
         assertEquals("El socio necesita un numero", ex.getMessage());
 
+    }
 }

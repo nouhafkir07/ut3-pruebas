@@ -67,6 +67,8 @@ class ClaseDirigidaTest {
     void cadaPruebaParteDeCero() {
         assertEquals(2, boxing.plazasLibres());
     }
+
+
     @ParameterizedTest(name = "un aforo de {0} no vale")
     @ValueSource(ints = {0, -1, -5})
     @DisplayName("No se puede crear una clase con aforo no positivo")
