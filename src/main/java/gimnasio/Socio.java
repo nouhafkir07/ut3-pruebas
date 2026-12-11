@@ -15,7 +15,7 @@ public class Socio {
     public String getNumero() {
         return numero;
     }
-
+/* He añadido este comentari para tener el tercer commit*/
     public String getNombre() {
         return nombre;
     }
