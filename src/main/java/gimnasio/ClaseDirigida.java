@@ -54,5 +54,6 @@ public class ClaseDirigida {
     }
     public String resumen() {
         return nombre + " (" + aforo + ")";
+//version de resumen-corto
     }
 }
