@@ -131,6 +131,7 @@ class ClaseDirigidaTest {
                 "El mensaje tendría que hablar del " + fragmentoEsperado
                         + ", y dice: " + ex.getMessage());
     }
+    //He añadido este pequeño cambio pero no me sale en el git
     @Test
     @DisplayName("Un socio con la cuota sin pagar no entra")
     void socioSinPagarLaCuota(){
