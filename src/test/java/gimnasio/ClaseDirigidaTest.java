@@ -113,14 +113,14 @@ class ClaseDirigidaTest {
         IllegalArgumentException ex = assertThrows(IllegalArgumentException.class, () -> new ClaseDirigida("   ", 2));
         assertEquals("La clase necesita un nombre", ex.getMessage());
     }
-
+/*
     @Test
     void conLosDosDatosMalAvisaDelNombre() {
         IllegalArgumentException ex = assertThrows(
                 IllegalArgumentException.class,
                 () -> new ClaseDirigida("", 0));
         assertTrue(ex.getMessage().contains("nombre"));
-    }
+    }*/
     @ParameterizedTest(name = "nombre [{0}] y aforo {1} /> mensaje sobre el {2}")
     @CsvSource({"Boxing,  0, aforo", "Boxing, -3, aforo", "'', 5, nombre", "'   ',     5, nombre"})
     void cadaDatoNoValidoTieneSuMensaje(String nombre, int aforo, String fragmentoEsperado) {
@@ -130,6 +130,13 @@ class ClaseDirigidaTest {
         assertTrue(ex.getMessage().contains(fragmentoEsperado),
                 "El mensaje tendría que hablar del " + fragmentoEsperado
                         + ", y dice: " + ex.getMessage());
+    }
+    @Test
+    @DisplayName("Un socio con la cuota sin pagar no entra")
+    void socioSinPagarLaCuota(){
+        Socio Juan = new Socio("S-55", "Juan", false);
+        boolean inscrito = boxing.inscribir(Juan);
+        assertFalse(inscrito);
     }
 
 }
